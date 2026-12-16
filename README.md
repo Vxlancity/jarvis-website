@@ -86,7 +86,7 @@ Fehler oder Textwünsche → Issue in diesem Repo oder direkt melden.
 
 ## 📜 Lizenz
 
-Der Code dieser Seite steht unter der MIT-Lizenz, siehe [`LICENSE`](LICENSE).
+Der Code dieser Seite steht unter der **JARVIS-Lizenz 1.0**, siehe [`LICENSE`](LICENSE). Kurz gesagt: Nur Vxlancity und ausgewählte Personen dürfen am Projekt arbeiten. Pull Requests sind erlaubt. Das Projekt darf nicht für eigene Zwecke geändert und nicht vermarktet werden.
 
 <div align="center">
 
