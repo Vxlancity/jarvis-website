@@ -24,7 +24,9 @@ Danach `http://127.0.0.1:8080` öffnen.
 
 ## Texte ändern
 
-Alle Texte stehen in `index.html`. Bei einem neuen Stand bitte Version, Datum, Statuszettel, „Stand der Arbeit“, „Was Beta 0.1 schon kann“, „Was Beta 0.1 nicht kann“, Modell-Tabelle, Verlauf und Fußzeile anpassen.
+Alle Texte stehen in `index.html`. Bei einem neuen Stand bitte Version, Datum, Statuszettel, „Stand der Arbeit“, „Was Beta 0.1 schon kann“, „Beispiele“, „Was Beta 0.1 nicht kann“, Modell-Tabelle, Verlauf, „Kontakt“ und Fußzeile anpassen.
+
+Die Kontaktwege (Discord, GitHub, E-Mail, Discord-Server) stehen direkt auf der Seite und öffnen ohne Weiterleitung auf das Portfolio.
 
 ## Lizenz
 
