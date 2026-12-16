@@ -1,8 +1,8 @@
 # JARVIS · Projektseite
 
-Statische Projektseite zu JARVIS. Papier-Look, kein JavaScript, keine Tracker, keine Cookies.
+Statische Projektseite zu JARVIS (Beta 0.1). Papier-Look, kein JavaScript, keine Tracker, keine Cookies.
 
-**Stand:** JARVIS ist Beta 0.1 und noch in Arbeit. Die Beta kann nur lesen.
+**Stand:** Beta 0.1, ausschließlich lesend. JARVIS ist noch in Arbeit.
 
 ## Dateien
 
@@ -22,11 +22,11 @@ python3 -m http.server 8080
 
 Danach `http://127.0.0.1:8080` öffnen.
 
-## Texte ändern
+## Inhalte ändern
 
-Alle Texte stehen in `index.html`. Bei einem neuen Stand bitte Version, Datum, Statuszettel, „Stand der Arbeit“, „Was Beta 0.1 schon kann“, „Beispiele“, „Was Beta 0.1 nicht kann“, Modell-Tabelle, Verlauf, „Kontakt“ und Fußzeile anpassen.
+Alle Texte stehen in `index.html`. Bei einem neuen Stand sind Version, Datum, Statuszettel, Projektstatus, Funktionsliste, Beispiele, Modelltabelle, Änderungsverlauf, Kontakt und Fußzeile anzupassen.
 
-Die Kontaktwege (Discord, GitHub, E-Mail, Discord-Server) stehen direkt auf der Seite und öffnen ohne Weiterleitung auf das Portfolio.
+Die Kontaktwege (Discord, GitHub, E-Mail, Discord-Server) stehen direkt auf der Seite. Es gibt keine Weiterleitung auf das Portfolio.
 
 ## Lizenz
 
