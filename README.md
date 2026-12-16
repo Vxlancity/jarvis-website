@@ -29,6 +29,8 @@ Made by [Vxlancity](https://github.com/Vxlancity).
 | Stand der Arbeit | Läuft schon / In Arbeit / Geplant |
 | Was Beta 0.1 schon kann | Was heute funktioniert |
 | Was Beta 0.1 nicht kann | Klare Liste der fehlenden Funktionen |
+| Technik in kurz | Stack, Fakten und Beispielausgabe des Update-Screens |
+| KI-Modelle und Mindestanforderungen | Empfohlene Modelle mit RAM und freiem Speicher |
 | Verlauf | Bisherige Schritte des Projekts |
 | Fußzeile | „Baustelle“ und Stand |
 
@@ -59,6 +61,7 @@ Alle Texte stehen direkt in `index.html`. Der aktuelle Stand ist an mehreren Ste
 - Version und Datum im Statuszettel und unter der Überschrift
 - Abschnitt **Stand der Arbeit** (Läuft schon / In Arbeit / Geplant)
 - Abschnitt **Was Beta 0.1 schon kann** und **Was Beta 0.1 nicht kann**
+- Abschnitt **KI-Modelle und Mindestanforderungen**, wenn sich Modelle oder Werte ändern
 - Eintrag im **Verlauf**
 
 ## 🌐 Online stellen

@@ -21,6 +21,7 @@
       <a href="#kann">Kann</a>
       <a href="#fehlt">Fehlt</a>
       <a href="#technik">Technik</a>
+      <a href="#modelle">Modelle</a>
     </nav>
     <span class="wip"><span class="dot" aria-hidden="true"></span>In Arbeit</span>
   </header>
@@ -77,7 +78,7 @@
               <li>Systemdaten lesen: CPU, Speicher, Speicherplatz, Uptime</li>
               <li>Ordner und Textdateien ansehen, nur lesend</li>
               <li>Chat über ein lokales Modell</li>
-              <li>Installer mit Auswahl für das KI-Modell</li>
+              <li>Installer mit Auswahl für das KI-Modell und Mindestanforderungen</li>
               <li>Update-Screen im Terminal mit Bestätigung</li>
             </ul>
           </div>
@@ -113,7 +114,7 @@
           <li><strong>In Dateien schauen.</strong> Das Panel zeigt Ordner und Textdateien aus den erlaubten Ordnern. Große Dateien werden gekürzt, Binärdateien nicht angezeigt.</li>
           <li><strong>Geschützt bleibt geschützt.</strong> Ordner wie <code>.ssh</code>, Dateien wie <code>.env</code> und Schlüssel sind für die Ansicht gesperrt.</li>
           <li><strong>Fragen stellen.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über Ollama. Die Antwort zeigt, welche Werkzeuge benutzt wurden.</li>
-          <li><strong>Sauber installieren.</strong> Der Installer führt durch Adresse, Port und Modellwahl, lädt das gewählte Modell und startet JARVIS.</li>
+          <li><strong>Sauber installieren.</strong> Der Installer führt durch Adresse, Port und Modellwahl, zeigt die empfohlenen Mindestanforderungen, lädt das gewählte Modell und startet JARVIS.</li>
           <li><strong>Updates bestätigen.</strong> Updates werden im Panel angefordert und im Terminal freigegeben. Dort läuft ein eigener Update-Screen.</li>
         </ul>
       </div>
@@ -145,7 +146,7 @@
       <div class="block-body split">
         <dl class="facts">
           <div><dt>Sprache</dt><dd>JavaScript auf Node.js, ohne Fremdpakete</dd></div>
-          <div><dt>KI-Modell</dt><dd>lokal über Ollama, zum Beispiel qwen2.5:1.5b</dd></div>
+          <div><dt>KI-Modell</dt><dd>lokal über Ollama, empfohlen qwen2.5:1.5b (mind. 4 GB RAM)</dd></div>
           <div><dt>Zugriff</dt><dd>nur lesend, nur in erlaubten Ordnern</dd></div>
           <div><dt>Updates</dt><dd>über Git, Bestätigung im Terminal</dd></div>
           <div><dt>Quellcode</dt><dd>privat, noch nicht veröffentlicht</dd></div>
@@ -165,9 +166,32 @@
       </div>
     </section>
 
-    <section id="verlauf" class="block">
+    <section id="modelle" class="block">
       <div class="block-head">
         <span class="num">06</span>
+        <h2>KI-Modelle und Mindestanforderungen</h2>
+      </div>
+      <div class="block-body">
+        <div class="table-wrap">
+          <table class="models">
+            <thead>
+              <tr><th scope="col">Modell</th><th scope="col">Download</th><th scope="col">RAM</th><th scope="col">Freier Speicher</th><th scope="col">Hinweis</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>qwen2.5:1.5b</code></td><td>ca. 1 GB</td><td>mind. 4 GB</td><td>mind. 2 GB</td><td>empfohlen für den Pi</td></tr>
+              <tr><td><code>llama3.2:3b</code></td><td>ca. 2 GB</td><td>mind. 8 GB</td><td>mind. 4 GB</td><td>bessere Antworten</td></tr>
+              <tr><td><code>qwen2.5:3b</code></td><td>ca. 2 GB</td><td>mind. 8 GB</td><td>mind. 4 GB</td><td>gute Qualität</td></tr>
+              <tr><td><code>mistral:7b</code></td><td>ca. 4 GB</td><td>mind. 8 GB</td><td>mind. 8 GB</td><td>stark, braucht viel RAM</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Das sind empfohlene Mindestwerte. Der Installer prüft RAM und freien Speicher und warnt, wenn das Gerät darunter liegt.</p>
+      </div>
+    </section>
+
+    <section id="verlauf" class="block">
+      <div class="block-head">
+        <span class="num">07</span>
         <h2>Verlauf</h2>
       </div>
       <div class="block-body">
@@ -175,6 +199,10 @@
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
             <div><strong>Beta 0.1 aufgesetzt.</strong> Grundgerüst, Web-Panel, Installer und Update-Screen. Read-Only.</div>
+          </li>
+          <li>
+            <time datetime="2026-12-16">16.12.2026</time>
+            <div><strong>Mindestanforderungen ergänzt.</strong> Installer und Panel zeigen jetzt RAM- und Speicherbedarf für die vier KI-Modelle.</div>
           </li>
           <li>
             <time>Als Nächstes</time>
