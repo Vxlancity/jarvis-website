@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JARVIS – noch in Arbeit</title>
+  <meta name="description" content="JARVIS ist ein lokaler Assistent für den Raspberry Pi. Die erste Beta ist in Arbeit und kann bisher nur lesen.">
+  <meta name="theme-color" content="#f2efe6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <div class="tape" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="brand" href="#">JARVIS</a>
+    <span class="brand-note">Projektseite</span>
+    <nav class="site-nav" aria-label="Seite">
+      <a href="#stand">Stand</a>
+      <a href="#kann">Kann</a>
+      <a href="#fehlt">Fehlt</a>
+      <a href="#technik">Technik</a>
+    </nav>
+    <span class="wip"><span class="dot" aria-hidden="true"></span>In Arbeit</span>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Lokaler Assistent · Raspberry Pi · Beta 0.1</p>
+        <h1>JARVIS ist <span class="hl">noch in Arbeit</span>.</h1>
+        <p class="lead">Ein Assistent, der auf dem eigenen Rechner läuft und dort nachliest, was du wissen willst. Die erste Beta liest Systemdaten und Dateien. Sie ändert nichts, führt keine Befehle aus und spricht noch nicht.</p>
+        <p class="meta">Letzte Änderung: 16. Dezember 2026 · Version 0.1.0-beta.1</p>
+      </div>
+
+      <aside class="card" aria-label="Projektstatus">
+        <div class="card-head">
+          <span>Statuszettel</span>
+          <span class="stamp">Beta</span>
+        </div>
+        <dl>
+          <div><dt>Projekt</dt><dd>JARVIS</dd></div>
+          <div><dt>Version</dt><dd>0.1.0-beta.1</dd></div>
+          <div><dt>Modus</dt><dd>Nur Lesen</dd></div>
+          <div><dt>Zustand</dt><dd>In Entwicklung</dd></div>
+          <div><dt>Öffentlich</dt><dd>Nein</dd></div>
+        </dl>
+        <p class="card-foot">Diese Seite ist eine Baustelle. Funktionen und Angaben können sich ändern.</p>
+      </aside>
+    </section>
+
+    <p class="note"><strong>Kurz gesagt:</strong> JARVIS ist weder fertig noch frei erhältlich. Was hier steht, ist der Zwischenstand vom 16.12.2026.</p>
+
+    <section id="was" class="block">
+      <div class="block-head">
+        <span class="num">01</span>
+        <h2>Was JARVIS werden soll</h2>
+      </div>
+      <div class="block-body prose">
+        <p>JARVIS ist ein Assistent für einen kleinen Rechner im eigenen Netz, zum Beispiel einen Raspberry Pi. Du stellst eine Frage zum System, zu einem Ordner oder zu einer Datei und bekommst eine Antwort, ohne dass Daten an einen Cloud-Dienst gehen.</p>
+        <p>Das Modell läuft lokal über Ollama. Die erste Beta kann ausschließlich lesen. Alles andere kommt später, in kleinen Schritten.</p>
+      </div>
+    </section>
+
+    <section id="stand" class="block">
+      <div class="block-head">
+        <span class="num">02</span>
+        <h2>Stand der Arbeit</h2>
+      </div>
+      <div class="block-body">
+        <div class="board">
+          <div class="col col-done">
+            <h3><span class="marker" aria-hidden="true">✓</span> Läuft schon</h3>
+            <ul>
+              <li>Web-Panel im Browser: Übersicht, Chat, Dateien, Updates</li>
+              <li>Systemdaten lesen: CPU, Speicher, Speicherplatz, Uptime</li>
+              <li>Ordner und Textdateien ansehen, nur lesend</li>
+              <li>Chat über ein lokales Modell</li>
+              <li>Installer mit Auswahl für das KI-Modell</li>
+              <li>Update-Screen im Terminal mit Bestätigung</li>
+            </ul>
+          </div>
+          <div class="col col-wip">
+            <h3><span class="marker" aria-hidden="true">…</span> In Arbeit</h3>
+            <ul>
+              <li>Sprachsteuerung</li>
+              <li>Feinschliff an der Beta</li>
+              <li>Mehr Testläufe auf dem Pi</li>
+            </ul>
+          </div>
+          <div class="col col-next">
+            <h3><span class="marker" aria-hidden="true">–</span> Geplant</h3>
+            <ul>
+              <li>Dateien ändern und Befehle ausführen</li>
+              <li>Automationen</li>
+              <li>Eine öffentliche Beta</li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">Für die geplanten Punkte gibt es keinen Termin. Erst wenn der aktuelle Teil sauber läuft, kommt der nächste.</p>
+      </div>
+    </section>
+
+    <section id="kann" class="block">
+      <div class="block-head">
+        <span class="num">03</span>
+        <h2>Was Beta 0.1 schon kann</h2>
+      </div>
+      <div class="block-body">
+        <ul class="plain-list">
+          <li><strong>Nachsehen.</strong> CPU, Arbeitsspeicher, Speicherplatz, Uptime, Hostname und Netzwerkadressen werden direkt vom System gelesen.</li>
+          <li><strong>In Dateien schauen.</strong> Das Panel zeigt Ordner und Textdateien aus den erlaubten Ordnern. Große Dateien werden gekürzt, Binärdateien nicht angezeigt.</li>
+          <li><strong>Geschützt bleibt geschützt.</strong> Ordner wie <code>.ssh</code>, Dateien wie <code>.env</code> und Schlüssel sind für die Ansicht gesperrt.</li>
+          <li><strong>Fragen stellen.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über Ollama. Die Antwort zeigt, welche Werkzeuge benutzt wurden.</li>
+          <li><strong>Sauber installieren.</strong> Der Installer führt durch Adresse, Port und Modellwahl, lädt das gewählte Modell und startet JARVIS.</li>
+          <li><strong>Updates bestätigen.</strong> Updates werden im Panel angefordert und im Terminal freigegeben. Dort läuft ein eigener Update-Screen.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="fehlt" class="block">
+      <div class="block-head">
+        <span class="num">04</span>
+        <h2>Was Beta 0.1 nicht kann</h2>
+      </div>
+      <div class="block-body">
+        <p class="big-line">Sie liest nur. Das ist Absicht.</p>
+        <ul class="plain-list two">
+          <li><strong>Keine Änderungen.</strong> Dateien bearbeiten, verschieben oder löschen geht nicht.</li>
+          <li><strong>Keine Befehle.</strong> JARVIS führt nichts auf dem System aus.</li>
+          <li><strong>Keine Geräte.</strong> Lichter, Steckdosen oder andere Geräte werden nicht gesteuert.</li>
+          <li><strong>Keine Stimme.</strong> Gesprochen wird noch nicht.</li>
+          <li><strong>Keine Anmeldung.</strong> Wer das Panel im Netzwerk öffnet, sieht alles. Deshalb ist standardmäßig nur der eigene Rechner erlaubt.</li>
+          <li><strong>Keine Veröffentlichung.</strong> Es gibt noch keinen Download und keinen öffentlichen Zugang.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="technik" class="block">
+      <div class="block-head">
+        <span class="num">05</span>
+        <h2>Technik in kurz</h2>
+      </div>
+      <div class="block-body split">
+        <dl class="facts">
+          <div><dt>Sprache</dt><dd>JavaScript auf Node.js, ohne Fremdpakete</dd></div>
+          <div><dt>KI-Modell</dt><dd>lokal über Ollama, zum Beispiel qwen2.5:1.5b</dd></div>
+          <div><dt>Zugriff</dt><dd>nur lesend, nur in erlaubten Ordnern</dd></div>
+          <div><dt>Updates</dt><dd>über Git, Bestätigung im Terminal</dd></div>
+          <div><dt>Quellcode</dt><dd>privat, noch nicht veröffentlicht</dd></div>
+        </dl>
+        <figure class="terminal">
+          <figcaption>Beispielausgabe</figcaption>
+          <pre><span class="prompt">$</span> ./jarvis.sh update
+
+  JARVIS · UPDATE-SCREEN
+  ──────────────────────
+  Aktuell:    v0.1.0-beta.1
+  Verfügbar:  1 neuer Commit auf main
+
+  Update jetzt installieren?   [J] Ja   [N] Nein
+  ▓▓▓▓▓▓▓░░░░░░░░  Warte auf Bestätigung in der Konsole …</pre>
+        </figure>
+      </div>
+    </section>
+
+    <section id="verlauf" class="block">
+      <div class="block-head">
+        <span class="num">06</span>
+        <h2>Verlauf</h2>
+      </div>
+      <div class="block-body">
+        <ol class="log">
+          <li>
+            <time datetime="2026-12-16">16.12.2026</time>
+            <div><strong>Beta 0.1 aufgesetzt.</strong> Grundgerüst, Web-Panel, Installer und Update-Screen. Read-Only.</div>
+          </li>
+          <li>
+            <time>Als Nächstes</time>
+            <div>Sprachsteuerung. Danach kommt der Rest der Liste.</div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div><strong>JARVIS</strong> · Diese Seite ist eine Baustelle.</div>
+    <div class="foot-small">Stand 16.12.2026 · Keine Cookies, keine Tracker, kein Newsletter.</div>
+  </footer>
+</body>
+</html>
