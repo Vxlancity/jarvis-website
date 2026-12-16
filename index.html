@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JARVIS – noch in Arbeit</title>
-  <meta name="description" content="JARVIS ist ein lokaler Assistent für den Raspberry Pi. Die erste Beta ist in Arbeit und kann bisher nur lesen. Beispiele und direkter Kontakt auf dieser Seite.">
+  <title>JARVIS · Projektseite – Beta 0.1</title>
+  <meta name="description" content="Projektseite zu JARVIS: lokaler KI-Assistent für den Raspberry Pi. Beta 0.1 ist ausschließlich lesend. Beispiele, Technik und Kontakt.">
   <meta name="theme-color" content="#f2efe6">
   <meta name="color-scheme" content="light">
-  <meta property="og:title" content="JARVIS – noch in Arbeit">
-  <meta property="og:description" content="Lokaler Assistent für den Raspberry Pi. Beta 0.1 liest Systemdaten und Dateien und ändert nichts.">
+  <meta property="og:title" content="JARVIS · Projektseite – Beta 0.1">
+  <meta property="og:description" content="Lokaler KI-Assistent für den Raspberry Pi. Beta 0.1 liest Systemdaten und Dateien und nimmt keine Änderungen vor.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -22,9 +22,9 @@
     <span class="brand-note">Projektseite</span>
     <nav class="site-nav" aria-label="Seite">
       <a href="#stand">Stand</a>
-      <a href="#kann">Kann</a>
+      <a href="#kann">Funktionen</a>
       <a href="#beispiele">Beispiele</a>
-      <a href="#fehlt">Fehlt</a>
+      <a href="#fehlt">Grenzen</a>
       <a href="#technik">Technik</a>
       <a href="#modelle">Modelle</a>
       <a href="#kontakt">Kontakt</a>
@@ -37,10 +37,10 @@
       <div class="hero-copy">
         <p class="kicker">Lokaler Assistent · Raspberry Pi · Beta 0.1</p>
         <h1>JARVIS ist <span class="hl">noch in Arbeit</span>.</h1>
-        <p class="lead">Ein Assistent, der auf dem eigenen Rechner läuft und dort nachliest, was du wissen willst. Die erste Beta liest Systemdaten und Dateien. Sie ändert nichts, führt keine Befehle aus und spricht noch nicht.</p>
+        <p class="lead">Ein lokaler Assistent für den eigenen Rechner. Die erste Beta liest Systemdaten und Dateien. Sie ändert nichts, führt keine Befehle aus und spricht noch nicht.</p>
         <p class="meta">Letzte Änderung: 16. Dezember 2026 · Version 0.1.0-beta.1</p>
         <p class="hero-links">
-          <a class="btn-link" href="#beispiele">Beispiele ansehen</a>
+          <a class="btn-link" href="#beispiele">Beispiele</a>
           <a class="btn-link btn-link-quiet" href="#kontakt">Kontakt</a>
         </p>
       </div>
@@ -57,47 +57,47 @@
           <div><dt>Zustand</dt><dd>In Entwicklung</dd></div>
           <div><dt>Öffentlich</dt><dd>Nein</dd></div>
         </dl>
-        <p class="card-foot">Diese Seite ist eine Baustelle. Funktionen und Angaben können sich ändern.</p>
+        <p class="card-foot">Diese Seite beschreibt einen Entwicklungsstand. Angaben und Funktionen können sich ändern.</p>
       </aside>
     </section>
 
-    <p class="note"><strong>Kurz gesagt:</strong> JARVIS ist weder fertig noch frei erhältlich. Was hier steht, ist der Zwischenstand vom 16.12.2026.</p>
+    <p class="note"><strong>Hinweis:</strong> JARVIS ist noch nicht veröffentlicht. Diese Seite gibt den Stand vom 16.12.2026 wieder.</p>
 
     <section id="was" class="block">
       <div class="block-head">
         <span class="num">01</span>
-        <h2>Was JARVIS werden soll</h2>
+        <h2>Ziel des Projekts</h2>
       </div>
       <div class="block-body prose">
-        <p>JARVIS ist ein Assistent für einen kleinen Rechner im eigenen Netz, zum Beispiel einen Raspberry Pi. Du stellst eine Frage zum System, zu einem Ordner oder zu einer Datei und bekommst eine Antwort, ohne dass Daten an einen Cloud-Dienst gehen.</p>
-        <p>Das Modell läuft lokal über eine eigene Engine auf Basis von llama.cpp. Die erste Beta kann ausschließlich lesen. Alles andere kommt später, in kleinen Schritten.</p>
+        <p>JARVIS ist ein Assistent für einen kleinen Rechner im lokalen Netzwerk, zum Beispiel einen Raspberry Pi. Fragen zu System, Ordnern oder Dateien werden direkt auf dem Gerät beantwortet, ohne Daten an einen Cloud-Dienst zu senden.</p>
+        <p>Das Modell läuft lokal über eine eigene Engine auf Basis von llama.cpp. Beta 0.1 ist ausschließlich lesend. Weitere Funktionen folgen schrittweise.</p>
       </div>
     </section>
 
     <section id="stand" class="block">
       <div class="block-head">
         <span class="num">02</span>
-        <h2>Stand der Arbeit</h2>
+        <h2>Projektstatus</h2>
       </div>
       <div class="block-body">
         <div class="board">
           <div class="col col-done">
-            <h3><span class="marker" aria-hidden="true">✓</span> Läuft schon</h3>
+            <h3><span class="marker" aria-hidden="true">✓</span> Vorhanden</h3>
             <ul>
               <li>Web-Panel im Browser: Übersicht, Chat, Dateien, Updates</li>
               <li>Systemdaten lesen: CPU, Speicher, Speicherplatz, Uptime</li>
-              <li>Ordner und Textdateien ansehen, nur lesend</li>
+              <li>Ordner und Textdateien anzeigen, nur lesen</li>
               <li>Chat über ein lokales Modell</li>
               <li>Installer mit Modellwahl, Mindestanforderungen und automatischer Einrichtung</li>
-              <li>Update-Screen im Terminal mit Bestätigung</li>
+              <li>Update-Bildschirm im Terminal mit Bestätigung</li>
             </ul>
           </div>
           <div class="col col-wip">
-            <h3><span class="marker" aria-hidden="true">…</span> In Arbeit</h3>
+            <h3><span class="marker" aria-hidden="true">…</span> In Entwicklung</h3>
             <ul>
               <li>Sprachsteuerung</li>
-              <li>Feinschliff an der Beta</li>
-              <li>Mehr Testläufe auf dem Pi</li>
+              <li>Feinschliff der Beta</li>
+              <li>Weitere Testläufe auf dem Raspberry Pi</li>
             </ul>
           </div>
           <div class="col col-next">
@@ -105,27 +105,27 @@
             <ul>
               <li>Dateien ändern und Befehle ausführen</li>
               <li>Automationen</li>
-              <li>Eine öffentliche Beta</li>
+              <li>Öffentliche Beta</li>
             </ul>
           </div>
         </div>
-        <p class="small">Für die geplanten Punkte gibt es keinen Termin. Erst wenn der aktuelle Teil sauber läuft, kommt der nächste.</p>
+        <p class="small">Für geplante Funktionen gibt es noch keinen Termin. Weitere Schritte folgen, sobald der aktuelle Stand stabil ist.</p>
       </div>
     </section>
 
     <section id="kann" class="block">
       <div class="block-head">
         <span class="num">03</span>
-        <h2>Was Beta 0.1 schon kann</h2>
+        <h2>Funktionen in Beta 0.1</h2>
       </div>
       <div class="block-body">
         <ul class="plain-list">
-          <li><strong>Nachsehen.</strong> CPU, Arbeitsspeicher, Speicherplatz, Uptime, Hostname und Netzwerkadressen werden direkt vom System gelesen.</li>
-          <li><strong>In Dateien schauen.</strong> Das Panel zeigt Ordner und Textdateien aus den erlaubten Ordnern. Große Dateien werden gekürzt, Binärdateien nicht angezeigt.</li>
-          <li><strong>Geschützt bleibt geschützt.</strong> Ordner wie <code>.ssh</code>, Dateien wie <code>.env</code> und Schlüssel sind für die Ansicht gesperrt.</li>
-          <li><strong>Fragen stellen.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über die eigene Engine (llama.cpp). Die Antwort zeigt, welche Werkzeuge benutzt wurden.</li>
-          <li><strong>Sauber installieren.</strong> Der Installer installiert fehlende Voraussetzungen, zeigt die empfohlenen Mindestanforderungen, führt durch Adresse, Port und Modellwahl, lädt die eigene Engine (llama.cpp) samt Modell und startet JARVIS.</li>
-          <li><strong>Updates bestätigen.</strong> Updates werden im Panel angefordert und im Terminal freigegeben. Dort läuft ein eigener Update-Screen.</li>
+          <li><strong>Systemdaten.</strong> CPU, Arbeitsspeicher, Speicherplatz, Uptime, Hostname und Netzwerkadressen werden direkt vom System gelesen.</li>
+          <li><strong>Dateiansicht.</strong> Das Panel zeigt Ordner und Textdateien aus den erlaubten Ordnern. Große Dateien werden gekürzt, Binärdateien werden nicht angezeigt.</li>
+          <li><strong>Geschützte Daten.</strong> Ordner wie <code>.ssh</code>, Dateien wie <code>.env</code> und Schlüssel sind für die Ansicht gesperrt.</li>
+          <li><strong>Chat.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über die eigene Engine (llama.cpp). Die Antwort zeigt die verwendeten Werkzeuge.</li>
+          <li><strong>Installation.</strong> Der Installer installiert fehlende Voraussetzungen, zeigt die empfohlenen Mindestanforderungen, fragt Adresse, Port und Modell ab, lädt die Engine (llama.cpp) mit Modell und startet JARVIS.</li>
+          <li><strong>Updates.</strong> Updates werden im Panel angefordert und im Terminal bestätigt. Dafür steht ein eigener Update-Bildschirm bereit.</li>
         </ul>
       </div>
     </section>
@@ -136,55 +136,55 @@
         <h2>Beispiele</h2>
       </div>
       <div class="block-body">
-        <p class="big-line">Frag einfach drauflos.</p>
-        <p class="body-text">Diese Fragen stehen im Chat des Panels bereit. Die Antworten hier sind Beispiele – auf deinem Gerät liest JARVIS die echten Werte.</p>
+        <p class="big-line">Beispielfragen aus dem Chat.</p>
+        <p class="body-text">Diese Fragen sind im Chat des Panels hinterlegt. Die Antworten sind Beispiele; auf dem jeweiligen Gerät liest JARVIS die tatsächlichen Werte.</p>
         <div class="example-grid">
           <article class="example">
             <p class="example-label">Frage</p>
             <p class="example-q">„Wie ist der Systemstatus?“</p>
             <p class="example-label">Beispielantwort</p>
             <p class="example-a">CPU bei 4 %, 780 MB von 4 GB RAM belegt, 38 % Speicherplatz frei. Uptime: 2 Tage 4 Stunden.</p>
-            <p class="example-foot">Werkzeug: system_info · Read-Only</p>
+            <p class="example-foot">Werkzeug: system_info · Nur Lesen</p>
           </article>
           <article class="example">
             <p class="example-label">Frage</p>
-            <p class="example-q">„Was liegt in meinem Home-Ordner?“</p>
+            <p class="example-q">„Welche Dateien liegen im Home-Ordner?“</p>
             <p class="example-label">Beispielantwort</p>
-            <p class="example-a">JARVIS listet die Ordner und Dateien auf. Geschützte Einträge wie <code>.ssh</code> und <code>.env</code> bleiben gesperrt.</p>
-            <p class="example-foot">Werkzeug: list_dir · Read-Only</p>
+            <p class="example-a">JARVIS listet Ordner und Dateien auf. Geschützte Einträge wie <code>.ssh</code> und <code>.env</code> bleiben gesperrt.</p>
+            <p class="example-foot">Werkzeug: list_dir · Nur Lesen</p>
           </article>
           <article class="example">
             <p class="example-label">Frage</p>
             <p class="example-q">„Wie viel Speicherplatz ist noch frei?“</p>
             <p class="example-label">Beispielantwort</p>
             <p class="example-a">Von 32 GB sind 12,4 GB frei. Belegt sind 19,6 GB (61 %).</p>
-            <p class="example-foot">Werkzeug: system_info · Read-Only</p>
+            <p class="example-foot">Werkzeug: system_info · Nur Lesen</p>
           </article>
           <article class="example">
             <p class="example-label">Frage</p>
             <p class="example-q">„Welche Dateien sind im Ordner ~/jarvis?“</p>
             <p class="example-label">Beispielantwort</p>
             <p class="example-a">JARVIS zeigt Ordner und Textdateien an. Große Dateien werden gekürzt, Binärdateien nicht angezeigt.</p>
-            <p class="example-foot">Werkzeug: list_dir · Read-Only</p>
+            <p class="example-foot">Werkzeug: list_dir · Nur Lesen</p>
           </article>
         </div>
-        <p class="small">Alle Antworten kommen lokal von der eigenen Engine (llama.cpp). Es werden keine Daten an Cloud-Dienste gesendet.</p>
+        <p class="small">Alle Antworten werden lokal von der eigenen Engine (llama.cpp) erzeugt. Es werden keine Daten an Cloud-Dienste gesendet.</p>
       </div>
     </section>
 
     <section id="fehlt" class="block">
       <div class="block-head">
         <span class="num">05</span>
-        <h2>Was Beta 0.1 nicht kann</h2>
+        <h2>Nicht in Beta 0.1 enthalten</h2>
       </div>
       <div class="block-body">
-        <p class="big-line">Sie liest nur. Das ist Absicht.</p>
+        <p class="big-line">Beta 0.1 ist ausschließlich lesend.</p>
         <ul class="plain-list two">
-          <li><strong>Keine Änderungen.</strong> Dateien bearbeiten, verschieben oder löschen geht nicht.</li>
-          <li><strong>Keine Befehle.</strong> JARVIS führt nichts auf dem System aus.</li>
-          <li><strong>Keine Geräte.</strong> Lichter, Steckdosen oder andere Geräte werden nicht gesteuert.</li>
-          <li><strong>Keine Stimme.</strong> Gesprochen wird noch nicht.</li>
-          <li><strong>Keine Anmeldung.</strong> Wer das Panel im Netzwerk öffnet, sieht alles. Deshalb ist standardmäßig nur der eigene Rechner erlaubt.</li>
+          <li><strong>Keine Änderungen.</strong> Dateien bearbeiten, verschieben oder löschen ist nicht möglich.</li>
+          <li><strong>Keine Befehle.</strong> JARVIS führt keine Befehle auf dem System aus.</li>
+          <li><strong>Keine Gerätesteuerung.</strong> Lichter, Steckdosen oder andere Geräte werden nicht gesteuert.</li>
+          <li><strong>Keine Sprachsteuerung.</strong> Sprachbefehle werden noch nicht unterstützt.</li>
+          <li><strong>Keine Anmeldung.</strong> Das Panel hat keine Zugangskontrolle. Standardmäßig ist es nur lokal erreichbar.</li>
           <li><strong>Keine Veröffentlichung.</strong> Es gibt noch keinen Download und keinen öffentlichen Zugang.</li>
         </ul>
       </div>
@@ -193,7 +193,7 @@
     <section id="technik" class="block">
       <div class="block-head">
         <span class="num">06</span>
-        <h2>Technik in kurz</h2>
+        <h2>Technik im Überblick</h2>
       </div>
       <div class="block-body split">
         <dl class="facts">
@@ -201,12 +201,12 @@
           <div><dt>KI-Modell</dt><dd>lokal über eigene Engine (llama.cpp), empfohlen qwen2.5:1.5b (mind. 4 GB RAM)</dd></div>
           <div><dt>Zugriff</dt><dd>nur lesend, nur in erlaubten Ordnern</dd></div>
           <div><dt>Updates</dt><dd>über Git, Bestätigung im Terminal</dd></div>
-          <div><dt>Quellcode</dt><dd>privat, noch nicht veröffentlicht</dd></div>
+          <div><dt>Quellcode</dt><dd>privat, nicht veröffentlicht</dd></div>
         </dl>
         <figure class="terminal">
           <figcaption>Beispielausgabe</figcaption>
           <pre><span class="prompt">$</span> ./jarvis.sh update
-JARVIS · UPDATE-SCREEN
+JARVIS · UPDATE-BILDSCHIRM
   ──────────────────────
   Aktuell:    v0.1.0-beta.1
   Verfügbar:  1 neuer Commit auf main
@@ -229,10 +229,10 @@ JARVIS · UPDATE-SCREEN
               <tr><th scope="col">Modell</th><th scope="col">Download</th><th scope="col">RAM</th><th scope="col">Freier Speicher</th><th scope="col">Hinweis</th></tr>
             </thead>
             <tbody>
-              <tr><td><code>qwen2.5:1.5b</code></td><td>ca. 1 GB</td><td>mind. 4 GB</td><td>mind. 2 GB</td><td>empfohlen für den Pi</td></tr>
-              <tr><td><code>llama3.2:3b</code></td><td>ca. 2 GB</td><td>mind. 8 GB</td><td>mind. 4 GB</td><td>bessere Antworten</td></tr>
+              <tr><td><code>qwen2.5:1.5b</code></td><td>ca. 1 GB</td><td>mind. 4 GB</td><td>mind. 2 GB</td><td>empfohlen für Raspberry Pi</td></tr>
+              <tr><td><code>llama3.2:3b</code></td><td>ca. 2 GB</td><td>mind. 8 GB</td><td>mind. 4 GB</td><td>höhere Antwortqualität</td></tr>
               <tr><td><code>qwen2.5:3b</code></td><td>ca. 2 GB</td><td>mind. 8 GB</td><td>mind. 4 GB</td><td>gute Qualität</td></tr>
-              <tr><td><code>mistral:7b</code></td><td>ca. 4 GB</td><td>mind. 8 GB</td><td>mind. 8 GB</td><td>stark, braucht viel RAM</td></tr>
+              <tr><td><code>mistral:7b</code></td><td>ca. 4 GB</td><td>mind. 8 GB</td><td>mind. 8 GB</td><td>hohe Qualität, hoher Speicherbedarf</td></tr>
             </tbody>
           </table>
         </div>
@@ -243,29 +243,29 @@ JARVIS · UPDATE-SCREEN
     <section id="verlauf" class="block">
       <div class="block-head">
         <span class="num">08</span>
-        <h2>Verlauf</h2>
+        <h2>Änderungsverlauf</h2>
       </div>
       <div class="block-body">
         <ol class="log">
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
-            <div><strong>Beta 0.1 aufgesetzt.</strong> Grundgerüst, Web-Panel, Installer und Update-Screen. Read-Only.</div>
+            <div><strong>Beta 0.1 erstellt.</strong> Grundgerüst, Web-Panel, Installer und Update-Bildschirm. Nur Lesen.</div>
           </li>
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
-            <div><strong>Mindestanforderungen ergänzt.</strong> Installer und Panel zeigen jetzt RAM- und Speicherbedarf für die vier KI-Modelle.</div>
+            <div><strong>Mindestanforderungen ergänzt.</strong> Installer und Panel zeigen RAM- und Speicherbedarf für die vier KI-Modelle.</div>
           </li>
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
-            <div><strong>Eigene Engine statt Ollama.</strong> Der Installer installiert fehlende Pakete automatisch und lädt llama.cpp samt GGUF-Modell.</div>
+            <div><strong>Eigene Engine auf Basis von llama.cpp.</strong> Der Installer installiert fehlende Pakete automatisch und lädt Engine und GGUF-Modell.</div>
           </li>
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
-            <div><strong>Beispiele und Kontakt ergänzt.</strong> Die Seite zeigt Beispiel-Fragen und direkte Kontaktwege. Keine Weiterleitung auf das Portfolio.</div>
+            <div><strong>Beispiele und Kontakt ergänzt.</strong> Die Seite zeigt Beispielfragen und direkte Kontaktwege.</div>
           </li>
           <li>
             <time>Als Nächstes</time>
-            <div>Sprachsteuerung. Danach kommt der Rest der Liste.</div>
+            <div>Sprachsteuerung und weitere geplante Funktionen.</div>
           </li>
         </ol>
       </div>
@@ -277,12 +277,12 @@ JARVIS · UPDATE-SCREEN
         <h2>Kontakt</h2>
       </div>
       <div class="block-body">
-        <p class="big-line">Melde dich direkt.</p>
-        <p class="body-text">Fragen zu JARVIS, Ideen oder ein eigener Wunsch? Schreib direkt – ohne Formular und ohne Umleitung auf das Portfolio.</p>
+        <p class="big-line">Direkter Kontakt.</p>
+        <p class="body-text">Fragen, Hinweise oder Anregungen zu JARVIS können direkt über die folgenden Kanäle gestellt werden.</p>
         <ul class="contact-list" aria-label="Kontaktwege">
           <li>
             <a class="contact-row" href="https://discord.com/users/1422272718459633664" target="_blank" rel="noopener noreferrer">
-              <span class="contact-main"><strong>Discord</strong><span class="contact-sub">Direkt anschreiben</span></span>
+              <span class="contact-main"><strong>Discord</strong><span class="contact-sub">Kontakt per Discord</span></span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
@@ -300,21 +300,21 @@ JARVIS · UPDATE-SCREEN
           </li>
           <li>
             <a class="contact-row" href="https://discord.gg/wtbcaw8AsT" target="_blank" rel="noopener noreferrer">
-              <span class="contact-main"><strong>Discord-Server</strong><span class="contact-sub">Community beitreten</span></span>
+              <span class="contact-main"><strong>Discord-Server</strong><span class="contact-sub">Discord-Community</span></span>
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
         </ul>
         <aside class="maker">
-          <p class="kicker">Vom Macher</p>
-          <p>JARVIS ist ein Projekt von <strong>Vxlancity</strong>. Neben JARVIS entstehen Webseiten und Web-Apps – kostenfrei auf Anfrage.</p>
+          <p class="kicker">Projektinfo</p>
+          <p>JARVIS ist ein Projekt von <strong>Vxlancity</strong>.</p>
         </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-foot">
-    <div><strong>JARVIS</strong> · Diese Seite ist eine Baustelle.</div>
+    <div><strong>JARVIS</strong> · Projektseite · Beta 0.1</div>
     <nav class="foot-links" aria-label="Fußzeile">
       <a href="#beispiele">Beispiele</a>
       <a href="#kontakt">Kontakt</a>
