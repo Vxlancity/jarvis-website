@@ -30,7 +30,7 @@ Made by [Vxlancity](https://github.com/Vxlancity).
 | Was Beta 0.1 schon kann | Was heute funktioniert |
 | Was Beta 0.1 nicht kann | Klare Liste der fehlenden Funktionen |
 | Technik in kurz | Stack, Fakten und Beispielausgabe des Update-Screens |
-| KI-Modelle und Mindestanforderungen | Empfohlene Modelle mit RAM und freiem Speicher |
+| KI-Modelle und Mindestanforderungen | Empfohlene Modelle mit RAM und freiem Speicher (GGUF, eigene Engine auf Basis von llama.cpp) |
 | Verlauf | Bisherige Schritte des Projekts |
 | Fußzeile | „Baustelle“ und Stand |
 

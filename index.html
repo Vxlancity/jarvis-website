@@ -60,7 +60,7 @@
       </div>
       <div class="block-body prose">
         <p>JARVIS ist ein Assistent für einen kleinen Rechner im eigenen Netz, zum Beispiel einen Raspberry Pi. Du stellst eine Frage zum System, zu einem Ordner oder zu einer Datei und bekommst eine Antwort, ohne dass Daten an einen Cloud-Dienst gehen.</p>
-        <p>Das Modell läuft lokal über Ollama. Die erste Beta kann ausschließlich lesen. Alles andere kommt später, in kleinen Schritten.</p>
+        <p>Das Modell läuft lokal über eine eigene Engine auf Basis von llama.cpp. Die erste Beta kann ausschließlich lesen. Alles andere kommt später, in kleinen Schritten.</p>
       </div>
     </section>
 
@@ -78,7 +78,7 @@
               <li>Systemdaten lesen: CPU, Speicher, Speicherplatz, Uptime</li>
               <li>Ordner und Textdateien ansehen, nur lesend</li>
               <li>Chat über ein lokales Modell</li>
-              <li>Installer mit Auswahl für das KI-Modell und Mindestanforderungen</li>
+              <li>Installer mit Modellwahl, Mindestanforderungen und automatischer Einrichtung</li>
               <li>Update-Screen im Terminal mit Bestätigung</li>
             </ul>
           </div>
@@ -113,8 +113,8 @@
           <li><strong>Nachsehen.</strong> CPU, Arbeitsspeicher, Speicherplatz, Uptime, Hostname und Netzwerkadressen werden direkt vom System gelesen.</li>
           <li><strong>In Dateien schauen.</strong> Das Panel zeigt Ordner und Textdateien aus den erlaubten Ordnern. Große Dateien werden gekürzt, Binärdateien nicht angezeigt.</li>
           <li><strong>Geschützt bleibt geschützt.</strong> Ordner wie <code>.ssh</code>, Dateien wie <code>.env</code> und Schlüssel sind für die Ansicht gesperrt.</li>
-          <li><strong>Fragen stellen.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über Ollama. Die Antwort zeigt, welche Werkzeuge benutzt wurden.</li>
-          <li><strong>Sauber installieren.</strong> Der Installer führt durch Adresse, Port und Modellwahl, zeigt die empfohlenen Mindestanforderungen, lädt das gewählte Modell und startet JARVIS.</li>
+          <li><strong>Fragen stellen.</strong> Der Chat beantwortet Fragen mit einem lokalen Modell über die eigene Engine (llama.cpp). Die Antwort zeigt, welche Werkzeuge benutzt wurden.</li>
+          <li><strong>Sauber installieren.</strong> Der Installer installiert fehlende Voraussetzungen, zeigt die empfohlenen Mindestanforderungen, führt durch Adresse, Port und Modellwahl, lädt die eigene Engine (llama.cpp) samt Modell und startet JARVIS.</li>
           <li><strong>Updates bestätigen.</strong> Updates werden im Panel angefordert und im Terminal freigegeben. Dort läuft ein eigener Update-Screen.</li>
         </ul>
       </div>
@@ -146,7 +146,7 @@
       <div class="block-body split">
         <dl class="facts">
           <div><dt>Sprache</dt><dd>JavaScript auf Node.js, ohne Fremdpakete</dd></div>
-          <div><dt>KI-Modell</dt><dd>lokal über Ollama, empfohlen qwen2.5:1.5b (mind. 4 GB RAM)</dd></div>
+          <div><dt>KI-Modell</dt><dd>lokal über eigene Engine (llama.cpp), empfohlen qwen2.5:1.5b (mind. 4 GB RAM)</dd></div>
           <div><dt>Zugriff</dt><dd>nur lesend, nur in erlaubten Ordnern</dd></div>
           <div><dt>Updates</dt><dd>über Git, Bestätigung im Terminal</dd></div>
           <div><dt>Quellcode</dt><dd>privat, noch nicht veröffentlicht</dd></div>
@@ -185,7 +185,7 @@
             </tbody>
           </table>
         </div>
-        <p class="small">Das sind empfohlene Mindestwerte. Der Installer prüft RAM und freien Speicher und warnt, wenn das Gerät darunter liegt.</p>
+        <p class="small">Alle Modelle liegen als GGUF-Dateien vor und laufen in der eigenen Engine auf Basis von llama.cpp. Das sind empfohlene Mindestwerte. Der Installer prüft RAM und freien Speicher, warnt, wenn das Gerät darunter liegt, und lädt Engine und Modell automatisch.</p>
       </div>
     </section>
 
@@ -203,6 +203,10 @@
           <li>
             <time datetime="2026-12-16">16.12.2026</time>
             <div><strong>Mindestanforderungen ergänzt.</strong> Installer und Panel zeigen jetzt RAM- und Speicherbedarf für die vier KI-Modelle.</div>
+          </li>
+          <li>
+            <time datetime="2026-12-16">16.12.2026</time>
+            <div><strong>Eigene Engine statt Ollama.</strong> Der Installer installiert fehlende Pakete automatisch und lädt llama.cpp samt GGUF-Modell.</div>
           </li>
           <li>
             <time>Als Nächstes</time>
